@@ -51,3 +51,9 @@ A green CI badge describes that workflow's current result, not a security, acces
 The 2026-11-17 audit found the upstream picomatch advisory [GHSA-fc5q-39xc-vjpf](https://github.com/advisories/GHSA-fc5q-39xc-vjpf) in development tooling, with no compatible patched release listed at that review. The offline CI badge is not a vulnerability-scan badge. Recheck npm audit during dependency review; do not force unrelated framework downgrades merely to remove an advisory count.
 
 Archived workflow definitions are excluded from automatic Actions updates because they do not execute. Reactivating one requires reviewing its action versions, permissions and costs first. The active offline workflow remains covered by monthly Actions updates.
+
+## November 29, 2026 dependency review
+
+Candidates: OpenAI SDK 7.57.0, typescript-eslint 8.72.2, Playwright 1.65.1 and dotenv 18.0.10. Quality and the deterministic verify pipeline run without live model or AWS access. These updates do not reactivate archived hosted/live workflows.
+
+ESLint 10.15.0 is deferred under the current Node >=22 compatibility contract: its official package engine is ^20.19.0 || ^22.13.0 || >=24, excluding Node 22.0 through 22.12. Raising that floor is a separate compatibility decision. A Dependabot ignore rule records the deferred major and should be revisited with the runtime policy.
