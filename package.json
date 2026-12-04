@@ -69,7 +69,7 @@
     "ajv-formats": "^3.0.1",
     "dotenv": "18.0.10",
     "eslint": "^9.0.0",
-    "eslint-config-prettier": "^10.0.0",
+    "eslint-config-prettier": "^10.1.9",
     "globals": "^17.14.0",
     "openai": "7.57.0",
     "pg": "^8.23.1",
