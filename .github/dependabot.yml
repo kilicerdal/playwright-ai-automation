@@ -5,6 +5,8 @@ updates:
     # Keep typings within the documented Node 22 runtime floor.
     ignore:
       # ESLint 10 requires Node >=22.13 within the Node 22 line; current floor is >=22.
+      - dependency-name: '@eslint/js'
+        versions: ['>=10.0.0']
       - dependency-name: eslint
         versions: ['>=10.0.0']
       - dependency-name: '@types/node'
@@ -13,6 +15,9 @@ updates:
       interval: weekly
     open-pull-requests-limit: 5
   - package-ecosystem: github-actions
+    ignore:
+      # Used only by the archived, disabled AWS workflow.
+      - dependency-name: aws-actions/configure-aws-credentials
     directory: /
     # Historical definitions stay disabled; reactivate only after a fresh review.
     exclude-paths:
