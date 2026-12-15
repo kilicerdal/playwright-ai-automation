@@ -57,3 +57,7 @@ Archived workflow definitions are excluded from automatic Actions updates becaus
 Candidates: OpenAI SDK 7.57.0, typescript-eslint 8.72.2 and dotenv 18.0.10. Playwright remains 1.64.1: the 1.65.1 candidate again failed the Firefox confirmation-page accessibility scan (250 other tests passed). This reproduces the previously recorded upgrade blocker; no accessibility assertion was removed. A playwright-core override keeps axe and the test runner on the same validated version. Revisit the browser upgrade after a complete passing candidate run. Quality and the deterministic verify pipeline run without live model or AWS access. These updates do not reactivate archived hosted/live workflows.
 
 ESLint 10.15.0 is deferred under the current Node >=22 compatibility contract: its official package engine is ^20.19.0 || ^22.13.0 || >=24, excluding Node 22.0 through 22.12. Raising that floor is a separate compatibility decision. A Dependabot ignore rule records the deferred major and should be revisited with the runtime policy.
+
+## December 14 dependency review
+
+Test axe 4.14.1, typescript-eslint 8.74.0, Node typings 22.20.7 and eslint-config-prettier 10.1.9 together. Keep @eslint/js on the ESLint 9 line; its standalone major-10 candidate failed offline CI. The core and preset major boundary now both have explicit ignore rules. The AWS credentials action is used only by the archived workflow; its update is declined and ignored without reactivating that workflow. Browser/core remain on the previously verified 1.64.1 pair.
