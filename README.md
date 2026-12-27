@@ -3,11 +3,13 @@
 [![Offline checks](https://github.com/kilicerdal/playwright-ai-automation/actions/workflows/offline-ci.yml/badge.svg?branch=main)](https://github.com/kilicerdal/playwright-ai-automation/actions/workflows/offline-ci.yml)
 ![Node 22+](https://img.shields.io/badge/Node-22%2B-339933?logo=nodedotjs) ![Tests: Playwright](https://img.shields.io/badge/Tests-Playwright-2EAD33) [![MIT license](https://img.shields.io/github/license/kilicerdal/playwright-ai-automation)](LICENSE)
 
-**Review in five minutes:** [What to run, which failure to inspect, and what it proves](docs/REVIEWER_GUIDE.md) · [Evidence provenance](docs/EVIDENCE.md).
+A local Playwright/TypeScript commerce lab combining customer journeys, PostgreSQL transactions, controlled defects and inspectable evidence. AI workflow examples are authored offline fixtures.
 
-**A local Playwright quality engineering showcase with guarded, authored AI-workflow examples, by Erdal Kilic.**
+**Review in five minutes:** [Reviewer journey](docs/REVIEWER_GUIDE.md) · [Setup and test commands](docs/REVIEWER_GUIDE.md#start) · [Evidence and limitations](docs/EVIDENCE.md) · [Current main CI](https://github.com/kilicerdal/playwright-ai-automation/actions?query=branch%3Amain)
 
-Run a real customer journey, reveal a controlled defect, and inspect evidence someone else can reproduce. V5 combines a guided presentation, streamed API observations, PostgreSQL commerce, and guarded AI workflow contracts.
+> Deterministic offline validation; no live model calls or AWS uploads on the default path.
+
+[![Conceptual overview of playwright-ai-automation; not an execution screenshot](docs/assets/social-preview.png)](docs/REVIEWER_GUIDE.md)
 
 **New: [inventory and pricing mutation testing](#local-source-mutation-testing).** Follow a surviving mutation through an assertion improvement, inspect six inventory and six pricing defects, and watch the captioned local walkthrough.
 
