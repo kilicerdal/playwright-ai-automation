@@ -61,3 +61,9 @@ ESLint 10.15.0 is deferred under the current Node >=22 compatibility contract: i
 ## December 14 dependency review
 
 Test axe 4.14.1, typescript-eslint 8.74.0, Node typings 22.20.7 and eslint-config-prettier 10.1.9 together. Keep @eslint/js on the ESLint 9 line; its standalone major-10 candidate failed offline CI. The core and preset major boundary now both have explicit ignore rules. The AWS credentials action is used only by the archived workflow; its update is declined and ignored without reactivating that workflow. Browser/core remain on the previously verified 1.64.1 pair.
+
+## December 29, 2026 dependency maintenance
+
+The compatible candidate set is globals 17.15.0, OpenAI SDK 7.74.1, tsx 4.23.16 and typescript-eslint 8.76.0. The transitive cross-spawn package is patched to 7.1.2. The `dependency-advisories` CI job runs `npm run audit:dependencies` against runtime and development packages and fails for any reported severity. The gate currently has no advisory exceptions; an advisory database/network failure is a failed check, not a clean result.
+
+TypeScript 7 is deferred: the supported typescript-eslint 8.x peer range excludes it, and its standalone update fails `npm ci` with ERESOLVE. Keep the current validated TypeScript 5.9 lock until a compiler/linter migration is qualified together. The Dependabot ignore records that support decision rather than forcing peer resolution. Historical review results above remain unchanged; current per-commit CI qualifies this candidate set.
