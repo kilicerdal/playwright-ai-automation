@@ -11,6 +11,21 @@ concurrency:
   group: offline-quality-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  dependency-advisories:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Check runtime and development dependency advisories
+        run: npm run audit:dependencies
+
   verify:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
